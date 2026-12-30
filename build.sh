@@ -21,6 +21,7 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$RES/MediaRemoteAdapter.framework"
 lipo -create $BINS -output "$APP/Contents/MacOS/TouchTune"
 cp Info.plist "$APP/Contents/"
+cp Icon/AppIcon.icns "$RES/"
 cp "$V/bin/mediaremote-adapter.pl" "$RES/"
 cp "$V/LICENSE" "$RES/mediaremote-adapter-LICENSE"
 

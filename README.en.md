@@ -16,21 +16,30 @@ To know when a mix starts, TouchTune reads what Music writes in the macOS log. I
 
 - MacBook Pro with a Touch Bar
 - macOS 15 or later. The drop needs macOS 26 and an administrator account; without them, you get a simple fade.
-- Xcode Command Line Tools 26 or later (`xcode-select --install`)
+
+## Installation
+
+1. Download [TouchTune.zip](https://github.com/myvoow/TouchTune/releases/latest/download/TouchTune.zip), open it and drag TouchTune to Applications.
+2. Open TouchTune. macOS blocks it the first time, because Apple has not checked the app.
+3. Go to System Settings > Privacy & Security and click "Open Anyway".
 
 ## Usage
+
+Touch the note in the Touch Bar to open TouchTune, then slide your finger along the bar to move through the song.
+
+The note at the top of the screen opens the settings: the language (French, English, Chinese or Russian) and the bar color, which TouchTune can also take from the cover.
+
+Tested on a 13-inch 2017 MacBook Pro with macOS 26.7.5, not on macOS 15 yet. The Apple silicon version has not been tried. TouchTune uses private Apple functions, so a macOS update may break it.
+
+## Build it yourself
+
+You need Xcode Command Line Tools 26 or later (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/myvoow/TouchTune.git
 cd TouchTune
 ./build.sh && open TouchTune.app
 ```
-
-Touch the note in the Touch Bar to open TouchTune, then slide your finger along the bar to move through the song.
-
-The note at the top of the screen opens the settings: the language (French, English, Chinese or Russian) and the bar color, which TouchTune can also take from the cover.
-
-Tested on a 13-inch 2017 MacBook Pro with macOS 26.7.5, not on macOS 15 yet. TouchTune uses private Apple functions, so a macOS update may break it.
 
 ## Thanks
 
